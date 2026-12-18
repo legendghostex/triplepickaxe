@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["DDD", "GBG", "OOO"],
+  "key": {
+    "D": { "item": "minecraft:diamond_block" },
+    "G": { "item": "minecraft:gold_block" },
+    "B": { "item": "minecraft:book" },
+    "O": { "item": "minecraft:obsidian" }
+  },
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": { "minecraft:stored_enchantments": { "levels": { "triplepickaxe:triple_pickaxe": 1 } } }
+  }
+}

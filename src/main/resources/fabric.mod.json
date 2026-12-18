@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "triplepickaxe",
+  "version": "${version}",
+  "name": "Triple Pickaxe",
+  "description": "Adds the Triple Pickaxe enchantment: mines a 3x3 area.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.triplepickaxe.TriplePickaxe"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
+}
